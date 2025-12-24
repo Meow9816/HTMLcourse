@@ -18,12 +18,9 @@
             alt="My photo"
             class="img-fluid rounded-circle mb-3"
           />
-          <h1>John Doe</h1>
-          <p>
-            This is my personal page. I am learning HTML and understanding how
-            websites work.
-          </p>
-          <button type="button" class="btn btn-primary">Like!</button>
+          <h1>meow</h1>
+          <p id="likeCount" class="mt-2">Likes: 0</p>
+          <button id="likeBtn" class="btn btn-primary">Like!</button>
           <div class="mt-4">
             <a href="about.html" class="d-block">About me</a>
 
@@ -39,5 +36,16 @@
         </div>
       </div>
     </div>
+    <script>
+      const likeButton = document.getElementById("likeBtn");
+      const likeCount = document.getElementById("likeCount");
+
+      let count = 0;
+
+      likeButton.addEventListener("click", function () {
+        count++;
+        likeCount.textContent = "Likes: " + count;
+      });
+    </script>
   </body>
 </html>
